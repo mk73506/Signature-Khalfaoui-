@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Signature — Khalfaoui</title>
+  <!-- Polices calligraphiques et élégantes Google Fonts -->
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  
+  <style>
+    body {
+      background-color: #111111;
+      color: #f5f5f5;
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 40px;
+      padding: 50px 20px;
+    }
+
+    .card {
+      background: #1a1a1a;
+      border: 1px solid #333;
+      border-radius: 12px;
+      padding: 40px 60px;
+      text-align: center;
+      width: 100%;
+      max-width: 550px;
+    }
+
+    .label {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: #888;
+      margin-bottom: 20px;
+    }
+
+    /* Style 1 : Calligraphie manuscrite dorée */
+    .sig-manuscrite {
+      font-family: 'Great Vibes', cursive;
+      font-size: 68px;
+      color: #d4af37;
+      margin: 0;
+      line-height: 1.1;
+      transform: rotate(-3deg);
+    }
+
+    .trait-or {
+      width: 220px;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #d4af37, transparent);
+      margin: 8px auto 0;
+    }
+
+    /* Style 2 : Signature officielle avec monogramme */
+    .sig-officielle {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .sig-officielle .nom {
+      font-family: 'Alex Brush', cursive;
+      font-size: 64px;
+      color: #ffffff;
+      margin: 0;
+    }
+
+    .sig-officielle .titre {
+      font-family: 'Cinzel', serif;
+      font-size: 11px;
+      letter-spacing: 4px;
+      color: #d4af37;
+      margin-top: 4px;
+      border-top: 1px solid #d4af37;
+      padding-top: 6px;
+    }
+
+    /* Style 3 : Signature sur fond clair (prête pour capture/PNG) */
+    .card-claire {
+      background: #ffffff;
+      color: #111111;
+    }
+
+    .sig-encre {
+      font-family: 'Great Vibes', cursive;
+      font-size: 68px;
+      color: #0f172a;
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Option 1 -->
+  <div class="card">
+    <div class="label">1. Style Calligraphique Or</div>
+    <p class="sig-manuscrite">Khalfaoui</p>
+    <div class="trait-or"></div>
+  </div>
+
+  <!-- Option 2 -->
+  <div class="card">
+    <div class="label">2. Signature & Monogramme MK</div>
+    <div class="sig-officielle">
+      <p class="nom">Monaïm Khalfaoui</p>
+      <span class="titre">ÉDITIONS MK • CARTHAGE</span>
+    </div>
+  </div>
+
+  <!-- Option 3 -->
+  <div class="card card-claire">
+    <div class="label">3. Encre Sombre (Fond Blanc)</div>
+    <p class="sig-encre">Khalfaoui</p>
+  </div>
+
+</body>
+</html>
