@@ -3,12 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Signature — Khalfaoui</title>
-  <!-- Polices calligraphiques et élégantes Google Fonts -->
-  <link rel="preconnect" href="https://googleapis.com">
+  <title>Signature — Monaïm Khalfaoui</title>
+    <link rel="preconnect" href="https://googleapis.com">
   <link rel="preconnect" href="https://gstatic.com" crossorigin>
   <link href="https://googleapis.com" rel="stylesheet">
-  
+  <script src="https://cloudflare.com"></script>
   <style>
     body {
       background-color: #111111;
@@ -17,18 +16,20 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 40px;
-      padding: 50px 20px;
+      gap: 35px;
+      padding: 40px 20px;
+      margin: 0;
     }
 
     .card {
       background: #1a1a1a;
       border: 1px solid #333;
       border-radius: 12px;
-      padding: 40px 60px;
+      padding: 35px 30px;
       text-align: center;
       width: 100%;
       max-width: 550px;
+      box-sizing: border-box;
     }
 
     .label {
@@ -36,10 +37,14 @@
       text-transform: uppercase;
       letter-spacing: 2px;
       color: #888;
-      margin-bottom: 20px;
+      margin-bottom: 15px;
     }
 
-    /* Style 1 : Calligraphie manuscrite dorée */
+    .capture-zone {
+      padding: 20px 10px;
+      display: inline-block;
+    }
+
     .sig-manuscrite {
       font-family: 'Great Vibes', cursive;
       font-size: 68px;
@@ -56,7 +61,6 @@
       margin: 8px auto 0;
     }
 
-    /* Style 2 : Signature officielle avec monogramme */
     .sig-officielle {
       display: inline-flex;
       flex-direction: column;
@@ -80,7 +84,6 @@
       padding-top: 6px;
     }
 
-    /* Style 3 : Signature sur fond clair (prête pour capture/PNG) */
     .card-claire {
       background: #ffffff;
       color: #111111;
@@ -92,31 +95,103 @@
       color: #0f172a;
       margin: 0;
     }
+
+    .actions {
+      margin-top: 20px;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn-dl {
+      background-color: #d4af37;
+      color: #111111;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn-dl.outline {
+      background-color: transparent;
+      color: #d4af37;
+      border: 1px solid #d4af37;
+    }
+
+    .card-claire .btn-dl.outline {
+      color: #0f172a;
+      border-color: #0f172a;
+    }
   </style>
 </head>
 <body>
 
-  <!-- Option 1 -->
   <div class="card">
     <div class="label">1. Style Calligraphique Or</div>
-    <p class="sig-manuscrite">Khalfaoui</p>
-    <div class="trait-or"></div>
-  </div>
-
-  <!-- Option 2 -->
-  <div class="card">
-    <div class="label">2. Signature & Monogramme MK</div>
-    <div class="sig-officielle">
-      <p class="nom">Monaïm Khalfaoui</p>
-      <span class="titre">ÉDITIONS MK • CARTHAGE</span>
+    <div id="sig1" class="capture-zone">
+      <p class="sig-manuscrite">Khalfaoui</p>
+      <div class="trait-or"></div>
+    </div>
+    <div class="actions">
+      <button class="btn-dl" onclick="telechargerPNG('sig1', 'Signature-Khalfaoui-Or.png')">Télécharger PNG (Transparent)</button>
+      <button class="btn-dl outline" onclick="telechargerSVG('Khalfaoui', '#d4af37', 'Signature-Khalfaoui-Or.svg')">Télécharger SVG</button>
     </div>
   </div>
 
-  <!-- Option 3 -->
+  <div class="card">
+    <div class="label">2. Signature & Monogramme MK</div>
+    <div id="sig2" class="capture-zone">
+      <div class="sig-officielle">
+        <p class="nom">Monaïm Khalfaoui</p>
+        <span class="titre">ÉDITIONS MK • CARTHAGE</span>
+      </div>
+    </div>
+    <div class="actions">
+      <button class="btn-dl" onclick="telechargerPNG('sig2', 'Signature-Monaim-Khalfaoui-MK.png')">Télécharger PNG (Transparent)</button>
+    </div>
+  </div>
+
   <div class="card card-claire">
     <div class="label">3. Encre Sombre (Fond Blanc)</div>
-    <p class="sig-encre">Khalfaoui</p>
+    <div id="sig3" class="capture-zone">
+      <p class="sig-encre">Khalfaoui</p>
+    </div>
+    <div class="actions">
+      <button class="btn-dl" onclick="telechargerPNG('sig3', 'Signature-Khalfaoui-Encre.png')">Télécharger PNG (Transparent)</button>
+      <button class="btn-dl outline" onclick="telechargerSVG('Khalfaoui', '#0f172a', 'Signature-Khalfaoui-Encre.svg')">Télécharger SVG</button>
+    </div>
   </div>
+
+  <script>
+    function telechargerPNG(elementId, nomFichier) {
+      const element = document.getElementById(elementId);
+      html2canvas(element, {
+        backgroundColor: null,
+        scale: 3
+      }).then(canvas => {
+        const lien = document.createElement('a');
+        lien.download = nomFichier;
+        lien.href = canvas.toDataURL('image/png');
+        lien.click();
+      });
+    }
+
+    function telechargerSVG(texte, couleur, nomFichier) {
+      const svgContent = `<svg xmlns="http://w3.org" width="500" height="150" viewBox="0 0 500 150">
+        <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" fill="${couleur}" font-family="'Great Vibes', cursive, Georgia, serif" font-size="72" font-style="italic">${texte}</text>
+      </svg>`;
+      const blob = new Blob([svgContent], { type: 'image/svg+xml;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const lien = document.createElement('a');
+      lien.download = nomFichier;
+      lien.href = url;
+      lien.click();
+      URL.revokeObjectURL(url);
+    }
+  </script>
 
 </body>
 </html>
