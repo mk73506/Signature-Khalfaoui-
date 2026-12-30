@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://w3.org" viewBox="0 0 600 220" width="600" height="220">
   <defs>
     <linearGradient id="gold-foil" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -8,38 +9,17 @@
     </linearGradient>
   </defs>
 
-  <text x="300" y="115" 
-        text-anchor="middle" 
-        font-family="'Brush Script MT', 'Segoe Script', 'Apple Chancery', cursive" 
-        font-style="italic"
-        font-size="88" 
-        fill="url(#gold-foil)" 
-        letter-spacing="1">
+  <text x="300" y="115" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="78" fill="url(#gold-foil)" letter-spacing="2">
     Khalfaoui
   </text>
 
-  <path d="M 145 122 Q 300 112 455 122" 
-        stroke="url(#gold-foil)" 
-        stroke-width="2" 
-        fill="none" 
-        stroke-linecap="round" />
+  <path d="M 145 125 Q 300 115 455 125" stroke="url(#gold-foil)" stroke-width="2" fill="none" stroke-linecap="round" />
 
-  <text x="300" y="165" 
-        text-anchor="middle" 
-        font-family="Georgia, 'Times New Roman', serif" 
-        font-size="18" 
-        font-weight="bold" 
-        fill="url(#gold-foil)" 
-        letter-spacing="4">
-    MONAÏM KHALFAOUI
+  <text x="300" y="168" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="url(#gold-foil)" letter-spacing="4">
+    MONA&#207;M KHALFAOUI
   </text>
 
-  <text x="300" y="190" 
-        text-anchor="middle" 
-        font-family="Georgia, 'Times New Roman', serif" 
-        font-size="13" 
-        fill="#A89050" 
-        letter-spacing="2">
-    Auteur • Créateur
+  <text x="300" y="192" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#A89050" letter-spacing="2">
+    Auteur &#8226; Cr&#233;ateur
   </text>
 </svg>
