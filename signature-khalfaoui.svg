@@ -1,0 +1,45 @@
+<svg xmlns="http://w3.org" viewBox="0 0 600 220" width="600" height="220">
+  <defs>
+    <linearGradient id="gold-foil" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF37" />
+      <stop offset="45%" stop-color="#F7EF8A" />
+      <stop offset="70%" stop-color="#C59B27" />
+      <stop offset="100%" stop-color="#996515" />
+    </linearGradient>
+  </defs>
+
+  <text x="300" y="115" 
+        text-anchor="middle" 
+        font-family="'Brush Script MT', 'Segoe Script', 'Apple Chancery', cursive" 
+        font-style="italic"
+        font-size="88" 
+        fill="url(#gold-foil)" 
+        letter-spacing="1">
+    Khalfaoui
+  </text>
+
+  <path d="M 145 122 Q 300 112 455 122" 
+        stroke="url(#gold-foil)" 
+        stroke-width="2" 
+        fill="none" 
+        stroke-linecap="round" />
+
+  <text x="300" y="165" 
+        text-anchor="middle" 
+        font-family="Georgia, 'Times New Roman', serif" 
+        font-size="18" 
+        font-weight="bold" 
+        fill="url(#gold-foil)" 
+        letter-spacing="4">
+    MONAÏM KHALFAOUI
+  </text>
+
+  <text x="300" y="190" 
+        text-anchor="middle" 
+        font-family="Georgia, 'Times New Roman', serif" 
+        font-size="13" 
+        fill="#A89050" 
+        letter-spacing="2">
+    Auteur • Créateur
+  </text>
+</svg>
