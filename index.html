@@ -37,6 +37,23 @@
       font-size: 0.85rem;
       letter-spacing: 1.5px;
       text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    .btn-share {
+      background-color: #181818;
+      color: #D4AF37;
+      border: 1px solid #D4AF37;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-size: 12px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .btn-share:hover {
+      background-color: #D4AF37;
+      color: #000000;
     }
     .container {
       width: 100%;
@@ -89,6 +106,22 @@
       font-size: 13px;
       display: inline-block;
     }
+    footer {
+      margin-top: 45px;
+      padding-top: 25px;
+      border-top: 1px solid #222222;
+      width: 100%;
+      max-width: 520px;
+      text-align: center;
+      color: #666666;
+      font-size: 11px;
+      line-height: 1.8;
+      letter-spacing: 1px;
+    }
+    footer strong {
+      color: #999999;
+      text-transform: uppercase;
+    }
   </style>
 </head>
 <body>
@@ -96,6 +129,7 @@
   <header>
     <h1>Monaïm Khalfaoui</h1>
     <p>Signatures Officielles &amp; Monogrammes</p>
+    <button class="btn-share" id="copyBtn" onclick="copierLien()">Copier le lien de la page</button>
   </header>
 
   <div class="container">
@@ -137,6 +171,24 @@
     </div>
 
   </div>
+
+  <footer>
+    <p><strong>Royaume MK &bull; Éditions MK Galerie Museum</strong></p>
+    <p>Musée Royal International de Carthage &bull; Tunisie</p>
+    <p>&copy; 2026 Monaïm Khalfaoui &mdash; Tous droits réservés.</p>
+  </footer>
+
+  <script>
+    function copierLien() {
+      navigator.clipboard.writeText(window.location.href).then(function() {
+        var btn = document.getElementById("copyBtn");
+        btn.innerText = "Lien copié ✓";
+        setTimeout(function() {
+          btn.innerText = "Copier le lien de la page";
+        }, 2500);
+      });
+    }
+  </script>
 
 </body>
 </html>
