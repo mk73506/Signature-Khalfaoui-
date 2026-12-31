@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Signatures Officielles — Monaïm Khalfaoui</title>
+  <script src="https://cloudflare.com"></script>
   <style>
     * {
       box-sizing: border-box;
@@ -106,6 +107,25 @@
       font-size: 13px;
       display: inline-block;
     }
+    .qr-box {
+      background-color: #0d0d0d;
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      padding: 14px;
+      border-radius: 8px;
+      border: 1px solid #D4AF37;
+      margin-bottom: 14px;
+    }
+    #qrcode img, #qrcode canvas {
+      margin-bottom: 0 !important;
+      display: block;
+    }
+    .qr-caption {
+      color: #777777;
+      font-size: 11px;
+      letter-spacing: 0.5px;
+    }
     footer {
       margin-top: 45px;
       padding-top: 25px;
@@ -170,6 +190,15 @@
       </div>
     </div>
 
+    <!-- 5. CODE QR OFFICIEL -->
+    <div class="card card-dark">
+      <p class="card-title">Accès Rapide &bull; Code QR Officiel</p>
+      <div class="qr-box">
+        <div id="qrcode"></div>
+      </div>
+      <p class="qr-caption">Scannez pour ouvrir la galerie officielle sur mobile</p>
+    </div>
+
   </div>
 
   <footer>
@@ -188,6 +217,15 @@
         }, 2500);
       });
     }
+
+    new QRCode(document.getElementById("qrcode"), {
+      text: "https://mk73506.github.io/Signature-Khalfaoui-/",
+      width: 160,
+      height: 160,
+      colorDark: "#D4AF37",
+      colorLight: "#0D0D0D",
+      correctLevel: QRCode.CorrectLevel.H
+    });
   </script>
 
 </body>
